@@ -1,0 +1,109 @@
+.login-container,
+.signup-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e0f7fa, #ffffff);
+  font-family: "Segoe UI", sans-serif;
+
+  background-image: url("../images/login.png");  /* update path as per your project structure */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  background-blend-mode: overlay;
+  background-color: rgba(255, 255, 255, 0.6);  /* light overlay for readability */
+
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Form Card Styling */
+.login-container form,
+.signup-container form {
+  background-color: #ffffffee;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Heading */
+.login-container h2,
+.signup-container h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #333;
+  animation: slideDown 1s ease-out;
+}
+
+/* Inputs */
+form input,
+form select {
+  width: 90%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+form input:focus,
+form select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.4);
+}
+
+/* Button */
+form button {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 25px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+form button:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+/* Error / Info Message */
+form p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: red;
+  animation: fadeIn 0.5s;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
